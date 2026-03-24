@@ -1,1 +1,1 @@
-# Yongjae_quantum_computing_tutorial
+# 용재, 야 너두 할 수 있어 - 1회차 : 야, 너두 양자컴퓨터 쓸 수 있어 코드 자료
